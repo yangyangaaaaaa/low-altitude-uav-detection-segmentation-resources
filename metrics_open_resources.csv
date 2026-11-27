@@ -1,0 +1,21 @@
+﻿指标,任务类别,中文说明,代码或协议入口,本包代码
+Precision,目标检测、跟踪与分类,预测为正的样本中真正例所占比例。,https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_score.html,evaluation/metrics_utils.py
+Recall,目标检测、跟踪与分类,真实正样本中被正确检出的比例。,https://scikit-learn.org/stable/modules/generated/sklearn.metrics.recall_score.html,evaluation/metrics_utils.py
+AP,目标检测,Precision—Recall曲线下的面积。,https://cocodataset.org/#detection-eval,evaluation/metrics_utils.py
+mAP,目标检测,各类别AP的平均值。,https://cocodataset.org/#detection-eval,evaluation/metrics_utils.py
+AP50 / AP75,目标检测,在IoU阈值0.50或0.75下计算的AP。,https://cocodataset.org/#detection-eval,evaluation/metrics_utils.py
+AR1 / AR10,目标检测,每张图像最多保留1个或10个检测结果时的平均召回率。,https://cocodataset.org/#detection-eval,evaluation/metrics_utils.py
+IoU,二维检测与分割,预测区域或检测框与真值的交集除以并集。,https://torchmetrics.readthedocs.io/en/stable/classification/jaccard_index.html,evaluation/metrics_utils.py
+DSC,语义/实例分割,预测区域与真实区域的Dice相似性系数。,https://lightning.ai/docs/torchmetrics/stable/segmentation/dice.html,evaluation/metrics_utils.py
+mIoU,多类别分割,各类别IoU的平均值。,https://torchmetrics.readthedocs.io/en/stable/classification/jaccard_index.html,evaluation/metrics_utils.py
+OA / Acc,分割,像素分类正确率。,https://scikit-learn.org/stable/modules/generated/sklearn.metrics.accuracy_score.html,evaluation/metrics_utils.py
+AP3D,三维目标检测,在三维空间检测框与真值框上计算IoU并得到的AP。,https://github.com/open-mmlab/mmdetection3d,evaluation/metrics_utils.py
+APBEV,三维目标检测,将三维框投影到鸟瞰图后计算IoU并得到的AP。,https://github.com/open-mmlab/mmdetection3d,evaluation/metrics_utils.py
+3D IoU,三维目标检测,三维检测框与真值框的体积交并比。,https://github.com/open-mmlab/mmdetection3d,evaluation/metrics_utils.py
+MAE,计数与回归,预测值与真实值绝对误差的平均值。,https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html,evaluation/metrics_utils.py
+Success,目标跟踪,基于预测框与真值框重叠率的跟踪成功率/曲线指标。,https://github.com/visionml/pytracking,evaluation/metrics_utils.py
+MOTA,多目标跟踪,综合漏检、误检和身份切换的多目标跟踪精度。,https://motchallenge.net/results/MOT17/,evaluation/metrics_utils.py
+IDF1,多目标跟踪,身份一致性F1指标。,https://motchallenge.net/results/MOT17/,evaluation/metrics_utils.py
+FPS / 延迟,部署效率,单位时间处理帧数及单帧推理耗时，应结合硬件和推理协议报告。,https://github.com/ultralytics/ultralytics,evaluation/metrics_utils.py
+参数量 / FLOPs,部署效率,模型参数数量与浮点运算量，用于描述计算规模。,https://github.com/open-mmlab/mmdetection,evaluation/metrics_utils.py
+SPL,导航/具身任务,结合路径长度和成功率的导航效率指标。,https://aihabitat.org/challenge/,evaluation/metrics_utils.py

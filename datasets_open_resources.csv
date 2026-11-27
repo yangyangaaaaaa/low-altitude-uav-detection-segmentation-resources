@@ -1,0 +1,27 @@
+﻿数据集或基准,任务方向,数据概况（规模、类别、简介与关键词）,数据入口,代码等资源入口,论文入口
+UAV123,目标检测与跟踪,规模与类别：110000帧；行人、自行车、汽车、船只等；视频跟踪基准；简介：UAV视角视频跟踪与检测；包含多种飞行和目标运动场景。；关键词：UAV跟踪；视频；目标检测,https://data.vision.ee.ethz.ch/cvl/aess/datasets/uav_123/,https://github.com/Johnsonirene/tracker_benchmark_v1.1,https://doi.org/10.1007/978-3-319-46448-0_27
+CARPK,车辆计数,规模与类别：1488张；车辆计数；简介：面向无人机视角车辆计数，常用于密集车辆计数和定位研究。；关键词：车辆计数；无人机；小目标,https://www.robots.ox.ac.uk/~vgg/data/carpk/,https://github.com/ekilic/Heatmap-Learner-CNN-for-Object-Counting,https://doi.org/10.1109/ICCV.2017.446
+VisDrone,目标检测与跟踪,规模与类别：8599张图像及视频序列；10类常见目标；简介：无人机视角检测、跟踪、计数和比赛基准，包含遮挡、尺度变化和复杂背景。；关键词：目标检测；多目标跟踪；无人机,https://visdrone.org/visdrone,https://github.com/VisDrone/VisDrone-Dataset,https://doi.org/10.1109/ICCVW54120.2021.00319
+UAVDT,车辆检测与跟踪,规模与类别：约80000张；汽车、卡车和公共汽车；简介：面向无人机视频车辆检测与跟踪的公开基准。；关键词：车辆检测；跟踪；视频,https://sites.google.com/view/grli-uavdt/,https://github.com/dataset-ninja/uavdt,—
+DroneSURF,无人机人脸识别,规模与类别：411451张；人脸；简介：无人机平台采集的人脸识别基准，论文页面提供数据集定义和实验信息。；关键词：人脸识别；无人机；SURF,—,—,https://doi.org/10.1109/FG.2019.8756593
+DroneDeploy,目标检测、计数与分割,规模与类别：约10000张；地面、车辆等；简介：DroneDeploy平台及其公开数据说明可用于无人机测绘、检测、计数和分割任务。；关键词：测绘；目标检测；分割,https://www.dronedeploy.com/,https://github.com/s3nh/drone-deploy-seg,—
+DAC-SDC,低功耗目标检测,规模与类别：约150000张；12个大类及95个子类；简介：面向无人机应用的低功耗目标检测挑战和基准。；关键词：低功耗；边缘部署；目标检测,—,—,https://doi.org/10.1109/TPAMI.2019.2932429
+AU-Air,低空交通监视,规模与类别：32823张；人、汽车、货车、卡车、摩托车等8类；简介：包含可见光、深度、红外和飞行状态信息的多模态低空交通数据集。；关键词：多模态；交通监视；无人机,https://bozcani.github.io/auair/,https://github.com/turgay-yildiz/DETR_based_object_detector,https://doi.org/10.1109/ICRA40945.2020.9196845
+UVSD4,车辆检测与分割,规模与类别：5874张；车辆；简介：面向低空无人机车辆检测和分割的公开数据资源，条目名称来自综述数据表。；关键词：车辆；检测；分割,—,—,—
+AeroScapes,语义分割,规模与类别：3269张；建筑物、道路、车辆、行人、树木等；简介：无人机航拍语义分割数据集，适合城市道路、建筑和植被场景。；关键词：语义分割；城市；无人机,—,https://github.com/QQ767172261/How-to-train-Deeplabv3-UAV-image-semantic-segmentation-data-set-aeroscapes-data-set-3269-images,—
+DroneSeg,语义分割,规模与类别：400张；树木、草等20类；简介：面向自然场景无人机图像分割的公开数据资源。；关键词：语义分割；植被；无人机,—,https://github.com/miquelmarti/DroneSegmentation,—
+UAVid,语义分割,规模与类别：300个视频序列；8类城市目标；简介：无人机视频语义分割基准，提供高分辨率序列和像素级标注。；关键词：视频分割；语义分割；城市,https://uavid.nl/,—,https://doi.org/10.1016/j.isprsjprs.2020.05.009
+NITRDrone,语义分割,规模与类别：2000+张；道路、行人和背景等；简介：航空图像语义场景理解数据集，包含道路、行人和背景类别。；关键词：语义分割；场景理解；无人机,—,https://github.com/drone-vision/NITRDrone-Dataset,—
+MOHR,多尺度目标检测,规模与类别：10631张；建筑、汽车、卡车、塌陷和洪灾等；简介：综述表中列出的多尺度无人机目标检测数据资源。；关键词：多尺度；目标检测；灾害场景,—,—,—
+FLAME,火灾检测,规模与类别：47992张；火焰/烟雾；简介：无人机航拍林火和火焰检测数据集，论文及代码仓库提供数据说明和基线。；关键词：火灾检测；烟雾；无人机,—,https://github.com/Benali96/flame-,https://doi.org/10.1016/j.comnet.2021.108001
+DroneCrowd,人群检测、跟踪与计数,规模与类别：33600张；人群；简介：无人机视角人群检测、密度估计、定位和跟踪基准。；关键词：人群；计数；跟踪,—,https://github.com/VisDrone/DroneCrowd,https://doi.org/10.1109/CVPR46437.2021.00772
+VisDrone2021,目标检测,规模与类别：10209张；行人、自行车、三轮车等；简介：VisDrone 2021目标检测挑战数据和结果。；关键词：目标检测；挑战赛；无人机,https://visdrone.org/visdrone,https://github.com/VisDrone/VisDrone-Dataset,https://doi.org/10.1109/ICCVW54120.2021.00319
+SeaDronesSee,海上人员检测,规模与类别：约54000张；船、救生衣、游泳者等6类；简介：面向海上开放水域人员检测的无人机/海事视觉基准。；关键词：海上救援；人员检测；无人机,https://seadronessee.cs.uni-tuebingen.de/,—,https://doi.org/10.1109/WACV51458.2022.00374
+DroneVehicle,RGB—红外车辆检测,规模与类别：56878张；汽车、公共汽车、面包车、货车和卡车；简介：配对可见光和红外航拍车辆检测数据集，用于跨模态融合和车辆检测。；关键词：RGB-红外；车辆检测；多模态,—,https://github.com/VisDrone/DroneVehicle,https://doi.org/10.1109/TCSVT.2022.3168279
+Manipal-UAV,小目标人员检测,规模与类别：13462张；人员；简介：大规模无人机人员检测数据集，重点关注小目标和基准评测。；关键词：人员检测；小目标；无人机,—,https://github.com/Akshathakrbhat/Manipal-UAV-Person-Dataset,https://doi.org/10.1016/j.isprsjprs.2022.11.008
+HIT-UAV,红外目标检测,规模与类别：2898张；行人、自行车、汽车等；简介：高空无人机红外热成像检测数据集，包含多类目标和热成像场景。；关键词：红外；热成像；目标检测,—,https://github.com/suojiashun/HIT-UAV-Infrared-Thermal-Dataset,https://doi.org/10.1038/s41597-023-02066-6
+WAID,野生动物监测,规模与类别：14375张；羊、牛等6类；简介：面向无人机野生动物检测的大规模数据集，适合动物监测和计数。；关键词：野生动物；目标检测；无人机,—,—,https://doi.org/10.3390/app131810397
+NVD,车辆检测,规模与类别：8450张；车辆；不同雪景天气；简介：Nordic vehicle dataset，关注雪天和低照度条件下的无人机车辆检测。；关键词：车辆检测；雪景；天气变化,—,—,https://doi.org/10.1109/CVPRW59228.2023.00560
+DroneSwarms,反无人机目标检测,规模与类别：9109张；无人机；简介：综述表中列出的无人机集群与反无人机检测数据资源。；关键词：反无人机；无人机检测；集群,—,—,—
+UEMM-Air,多模态车辆检测,规模与类别：约20000张；多场景、多车型；简介：面向无人机多模态任务的综合数据资源，涵盖城市、公园等场景和多种车辆。；关键词：多模态；车辆检测；无人机,https://arxiv.org/abs/2406.06230,—,https://doi.org/10.48550/arXiv.2406.06230
+Boreal Forest Fire,野火检测与烟雾分割,规模与类别：4954张；火灾/烟雾；简介：综述表中列出的北方森林火灾检测与烟雾分割数据资源。；关键词：野火；烟雾分割；无人机,—,—,—

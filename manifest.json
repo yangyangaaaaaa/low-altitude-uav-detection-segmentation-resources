@@ -1,0 +1,10 @@
+{
+  "project": "低空无人机目标检测与分割研究综述：开放资源",
+  "created": "2026-11-26",
+  "methods": 85,
+  "datasets": 26,
+  "metrics": 20,
+  "references": 213,
+  "source_extract": "outputs/260461_resources_extract",
+  "contains_third_party_files": false
+}
