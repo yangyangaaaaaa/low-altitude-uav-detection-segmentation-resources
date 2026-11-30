@@ -47,8 +47,8 @@
 | DPM | A discriminatively trained, multiscale, deformable part model | 手工特征；可变形部件模型；目标检测 | [论文](https://doi.org/10.1109/CVPR.2008.4587597) | — |
 | ORB | ORB: An efficient alternative to SIFT or SURF | 局部特征；关键点；目标检测 | [论文](https://doi.org/10.1109/ICCV.2011.6126544) | — |
 | SSCBOW | Automatic target detection in high-resolution remote sensing images using spatial sparse coding bag-of-words model | 稀疏编码；词袋模型；遥感检测 | [论文](https://doi.org/10.1109/LGRS.2011.2161569) | — |
-| COPD | — | 手工特征；遥感目标检测 | — | — |
-| Multi-Cue | — | 多线索；航空图像检测 | — | — |
+| COPD | Multiclass geospatial object detection and geographic image classification based on collection of part detectors | 手工特征；部件检测；遥感目标检测 | [论文 DOI](https://doi.org/10.1016/j.isprsjprs.2014.10.002) | — |
+| Multi-Cue | Multi-Cue Vehicle Detection for Semantic Video Compression in Georegistered Aerial Videos | 多线索融合；航空视频；车辆检测 | [论文预印本](https://arxiv.org/abs/1907.01176) | — |
 | 3D-Teacher | A 3D teacher for car detection in aerial images | 三维几何；车辆检测；航空图像 | [论文](https://doi.org/10.1109/ICCV.2007.4408834) | — |
 | SIFT-SVM | A SIFT-SVM method for detecting cars in UAV images | SIFT；SVM；车辆检测；无人机 | [论文](https://doi.org/10.1109/IGARSS.2012.6352585) | — |
 | Top-down HOG | — | HOG；俯视视角；目标检测 | — | — |
@@ -187,11 +187,11 @@
 | DAC-SDC | 低功耗目标检测 | 规模与类别：约150000张；12个大类及95个子类<br>简介：面向无人机应用的低功耗目标检测挑战和基准。<br>关键词：低功耗；边缘部署；目标检测 | — | — | [论文](https://doi.org/10.1109/TPAMI.2019.2932429) |
 | AU-Air | 低空交通监视 | 规模与类别：32823张；人、汽车、货车、卡车、摩托车等8类<br>简介：包含可见光、深度、红外和飞行状态信息的多模态低空交通数据集。<br>关键词：多模态；交通监视；无人机 | [数据集主页](https://bozcani.github.io/auair/) | [基于该数据集的检测器实现示例](https://github.com/turgay-yildiz/DETR_based_object_detector) | [论文](https://doi.org/10.1109/ICRA40945.2020.9196845) |
 | UVSD4 | 车辆检测与分割 | 规模与类别：5874张；车辆<br>简介：面向低空无人机车辆检测和分割的公开数据资源，条目名称来自综述数据表。<br>关键词：车辆；检测；分割 | — | — | — |
-| AeroScapes | 语义分割 | 规模与类别：3269张；建筑物、道路、车辆、行人、树木等<br>简介：无人机航拍语义分割数据集，适合城市道路、建筑和植被场景。<br>关键词：语义分割；城市；无人机 | — | [语义分割训练代码与数据说明](https://github.com/QQ767172261/How-to-train-Deeplabv3-UAV-image-semantic-segmentation-data-set-aeroscapes-data-set-3269-images) | — |
+| AeroScapes | 语义分割 | 规模与类别：3269张；建筑物、道路、车辆、行人、树木等<br>简介：无人机航拍语义分割数据集，适合城市道路、建筑和植被场景。<br>关键词：语义分割；城市；无人机 | [数据集仓库](https://github.com/ishann/aeroscapes) | [语义分割训练代码与数据说明](https://github.com/QQ767172261/How-to-train-Deeplabv3-UAV-image-semantic-segmentation-data-set-aeroscapes-data-set-3269-images) | — |
 | DroneSeg | 语义分割 | 规模与类别：400张；树木、草等20类<br>简介：面向自然场景无人机图像分割的公开数据资源。<br>关键词：语义分割；植被；无人机 | — | [分割数据处理与训练代码](https://github.com/miquelmarti/DroneSegmentation) | — |
 | UAVid | 语义分割 | 规模与类别：300个视频序列；8类城市目标<br>简介：无人机视频语义分割基准，提供高分辨率序列和像素级标注。<br>关键词：视频分割；语义分割；城市 | [官方数据集主页](https://uavid.nl/) | — | [论文](https://doi.org/10.1016/j.isprsjprs.2020.05.009) |
 | NITRDrone | 语义分割 | 规模与类别：2000+张；道路、行人和背景等<br>简介：航空图像语义场景理解数据集，包含道路、行人和背景类别。<br>关键词：语义分割；场景理解；无人机 | — | [数据集仓库与使用说明](https://github.com/drone-vision/NITRDrone-Dataset) | — |
-| MOHR | 多尺度目标检测 | 规模与类别：10631张；建筑、汽车、卡车、塌陷和洪灾等<br>简介：综述表中列出的多尺度无人机目标检测数据资源。<br>关键词：多尺度；目标检测；灾害场景 | — | — | — |
+| MOHR | 多尺度目标检测 | 规模与类别：10631张；建筑、汽车、卡车、塌陷和洪灾等<br>简介：面向高分辨率无人机影像的多尺度目标检测数据资源，可用于建筑、车辆和灾害场景分析。<br>关键词：多尺度；目标检测；高分辨率无人机影像 | [数据集论文 DOI](https://doi.org/10.1016/j.neucom.2020.08.074) | — | [数据集论文 DOI](https://doi.org/10.1016/j.neucom.2020.08.074) |
 | FLAME | 火灾检测 | 规模与类别：47992张；火焰/烟雾<br>简介：无人机航拍林火和火焰检测数据集，论文及代码仓库提供数据说明和基线。<br>关键词：火灾检测；烟雾；无人机 | — | [火灾检测基线代码与数据说明](https://github.com/Benali96/flame-) | [论文](https://doi.org/10.1016/j.comnet.2021.108001) |
 | DroneCrowd | 人群检测、跟踪与计数 | 规模与类别：33600张；人群<br>简介：无人机视角人群检测、密度估计、定位和跟踪基准。<br>关键词：人群；计数；跟踪 | — | [人群检测、计数和跟踪代码与数据说明](https://github.com/VisDrone/DroneCrowd) | [论文](https://doi.org/10.1109/CVPR46437.2021.00772) |
 | VisDrone2021 | 目标检测 | 规模与类别：10209张；行人、自行车、三轮车等<br>简介：VisDrone 2021目标检测挑战数据和结果。<br>关键词：目标检测；挑战赛；无人机 | [官方数据集主页](https://visdrone.org/visdrone) | [官方数据集仓库、组织说明与相关工具](https://github.com/VisDrone/VisDrone-Dataset) | [论文](https://doi.org/10.1109/ICCVW54120.2021.00319) |
@@ -199,9 +199,9 @@
 | DroneVehicle | RGB—红外车辆检测 | 规模与类别：56878张；汽车、公共汽车、面包车、货车和卡车<br>简介：配对可见光和红外航拍车辆检测数据集，用于跨模态融合和车辆检测。<br>关键词：RGB-红外；车辆检测；多模态 | — | [RGB—红外车辆检测代码与数据说明](https://github.com/VisDrone/DroneVehicle) | [论文](https://doi.org/10.1109/TCSVT.2022.3168279) |
 | Manipal-UAV | 小目标人员检测 | 规模与类别：13462张；人员<br>简介：大规模无人机人员检测数据集，重点关注小目标和基准评测。<br>关键词：人员检测；小目标；无人机 | — | [人员检测数据集仓库与下载说明](https://github.com/Akshathakrbhat/Manipal-UAV-Person-Dataset) | [论文](https://doi.org/10.1016/j.isprsjprs.2022.11.008) |
 | HIT-UAV | 红外目标检测 | 规模与类别：2898张；行人、自行车、汽车等<br>简介：高空无人机红外热成像检测数据集，包含多类目标和热成像场景。<br>关键词：红外；热成像；目标检测 | — | [红外热成像数据集仓库与下载说明](https://github.com/suojiashun/HIT-UAV-Infrared-Thermal-Dataset) | [论文](https://doi.org/10.1038/s41597-023-02066-6) |
-| WAID | 野生动物监测 | 规模与类别：14375张；羊、牛等6类<br>简介：面向无人机野生动物检测的大规模数据集，适合动物监测和计数。<br>关键词：野生动物；目标检测；无人机 | — | — | [论文](https://doi.org/10.3390/app131810397) |
-| NVD | 车辆检测 | 规模与类别：8450张；车辆；不同雪景天气<br>简介：Nordic vehicle dataset，关注雪天和低照度条件下的无人机车辆检测。<br>关键词：车辆检测；雪景；天气变化 | — | — | [论文](https://doi.org/10.1109/CVPRW59228.2023.00560) |
-| DroneSwarms | 反无人机目标检测 | 规模与类别：9109张；无人机<br>简介：综述表中列出的无人机集群与反无人机检测数据资源。<br>关键词：反无人机；无人机检测；集群 | — | — | — |
+| WAID | 野生动物监测 | 规模与类别：14375张；羊、牛等6类<br>简介：面向无人机野生动物监测与计数的数据集。<br>关键词：野生动物；目标检测；无人机 | [数据集仓库](https://github.com/Xiaohuicui/WAID) | — | [论文 DOI](https://doi.org/10.3390/app131810397) |
+| NVD | 车辆检测 | 规模与类别：8450张；车辆；不同雪景天气<br>简介：Nordic Vehicle Dataset，关注雪天和低照度条件下的车辆检测。<br>关键词：车辆检测；雪景；天气变化 | [数据集主页](https://nvd.ltu-ai.dev/Home.html) | — | [论文 DOI](https://doi.org/10.1109/CVPRW59228.2023.00560) |
+| DroneSwarms | 反无人机目标检测 | 规模与类别：9109张；无人机<br>简介：面向无人机集群与反无人机识别的数据资源，项目页提供数据集与研究说明。<br>关键词：反无人机；无人机检测；集群 | [项目主页](https://hiyuur.github.io/) | — | [论文预印本](https://arxiv.org/abs/2405.11276) |
 | UEMM-Air | 多模态车辆检测 | 规模与类别：约20000张；多场景、多车型<br>简介：面向无人机多模态任务的综合数据资源，涵盖城市、公园等场景和多种车辆。<br>关键词：多模态；车辆检测；无人机 | [数据说明预印本](https://arxiv.org/abs/2406.06230) | — | [论文](https://doi.org/10.48550/arXiv.2406.06230) |
 | Boreal Forest Fire | 野火检测与烟雾分割 | 规模与类别：4954张；火灾/烟雾<br>简介：综述表中列出的北方森林火灾检测与烟雾分割数据资源。<br>关键词：野火；烟雾分割；无人机 | — | — | — |
 
@@ -236,6 +236,26 @@
 
 综述的213条参考文献已整理为 [`papers_index.csv`](papers_index.csv)，包含原始著录文本、DOI和可打开的论文入口。方法和数据集表格优先列出与条目直接相关的论文；完整著录信息请查阅该文件。
 
+## 近期补充入口
+
+本节列出本轮补查后保留下来的入口。论文入口、作者页面和数据集主页分别按其实际用途标注。
+
+| 资源 | 入口用途 | 链接 |
+| :--- | :--- | :--- |
+| AugFPN | 论文与作者代码 | [论文 DOI](https://doi.org/10.1109/CVPR42600.2020.01261)；[作者代码仓库](https://github.com/Gus-Guo/AugFPN) |
+| D-A-Feature Fusion SSD | 论文入口 | [论文 DOI](https://doi.org/10.1145/3446999.3447023) |
+| DSHNet | 代码仓库 | [代码仓库](https://github.com/we1pingyu/DSHNet) |
+| S²A-Net | 代码仓库 | [代码仓库](https://github.com/csuhan/s2anet) |
+| Deeplomatics | 作者发表页面 | [作者发表页面](https://acoustique.cnam.fr/contacts/bavu/en/publication/hengy-hal-03831918/) |
+| DroneSURF | 数据集说明页面 | [数据集页面](https://iab-rubric.org/resources/dronesurf) |
+| AeroScapes | 语义分割 | 规模与类别：3269张；建筑物、道路、车辆、行人、树木等<br>简介：无人机航拍语义分割数据集，适合城市道路、建筑和植被场景。<br>关键词：语义分割；城市；无人机 | [数据集仓库](https://github.com/ishann/aeroscapes) | [语义分割训练代码与数据说明](https://github.com/QQ767172261/How-to-train-Deeplabv3-UAV-image-semantic-segmentation-data-set-aeroscapes-data-set-3269-images) | — |
+| NITRDrone | 数据集仓库 | [数据集仓库](https://github.com/drone-vision/NITRDrone-Dataset) |
+| MOHR | 多尺度目标检测 | 规模与类别：10631张；建筑、汽车、卡车、塌陷和洪灾等<br>简介：面向高分辨率无人机影像的多尺度目标检测数据资源，可用于建筑、车辆和灾害场景分析。<br>关键词：多尺度；目标检测；高分辨率无人机影像 | [数据集论文 DOI](https://doi.org/10.1016/j.neucom.2020.08.074) | — | [数据集论文 DOI](https://doi.org/10.1016/j.neucom.2020.08.074) |
+| DroneCrowd | 数据集仓库 | [数据集仓库](https://github.com/VisDrone/DroneCrowd) |
+| DroneVehicle | 数据集仓库 | [数据集仓库](https://github.com/VisDrone/DroneVehicle) |
+| Manipal-UAV | 数据集仓库 | [数据集仓库](https://github.com/Akshathakrbhat/Manipal-UAV-Person-Dataset) |
+| HIT-UAV | 红外数据集仓库 | [数据集仓库](https://github.com/suojiashun/HIT-UAV-Infrared-Thermal-Dataset) |
+| DroneSwarms | 反无人机目标检测 | 规模与类别：9109张；无人机<br>简介：面向无人机集群与反无人机识别的数据资源，项目页提供数据集与研究说明。<br>关键词：反无人机；无人机检测；集群 | [项目主页](https://hiyuur.github.io/) | — | [论文预印本](https://arxiv.org/abs/2405.11276) |
 ## 文件说明
 
 | 文件 | 用途 |
@@ -248,3 +268,16 @@
 | `evaluation/metrics_utils.py` | 轻量指标示例代码 |
 | `checksums_sha256.csv` | 包内文件SHA-256校验值 |
 | `manifest.json` | 包信息和统计 |
+
+
+
+
+
+## 本轮补充入口（2026-11-30）
+
+| 资源 | 入口用途 | 链接 |
+| :--- | :--- | :--- |
+| GANet | 论文与作者代码 | [论文 DOI](https://doi.org/10.1145/3394171.3413816)；[作者代码仓库](https://isrc.iscas.ac.cn/gitlab/research/ganet) |
+| BSSD | 论文入口 | [论文 DOI](https://doi.org/10.1109/TAI.2021.3081057) |
+| CRENet | 论文入口 | [论文 DOI](https://doi.org/10.1007/978-3-030-66823-5_39) |
+| Drone-GAN | 论文入口 | [论文 DOI](https://doi.org/10.3390/e23101358) |

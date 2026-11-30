@@ -6,5 +6,6 @@
   "metrics": 20,
   "references": 213,
   "source_extract": "outputs/260461_resources_extract",
-  "contains_third_party_files": false
+  "contains_third_party_files": false,
+  "updated": "2026-11-30"
 }

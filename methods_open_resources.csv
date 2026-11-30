@@ -1,86 +1,86 @@
-﻿方法/模型,研究方向,论文题名,关键词,论文入口,代码或项目入口
-VJ Det,手工特征与浅层检测,Rapid object detection using a boosted cascade of simple features,手工特征；级联分类器；目标检测,https://doi.org/10.1109/CVPR.2001.990517,—
-HOG Det / HOG+SVM hybrid detector / HOG+SVM palm-tree detector,手工特征与浅层检测,Histograms of oriented gradients for human detection,手工特征；HOG；SVM；目标检测,https://doi.org/10.1109/CVPR.2005.177,—
-DPM,手工特征与浅层检测,"A discriminatively trained, multiscale, deformable part model",手工特征；可变形部件模型；目标检测,https://doi.org/10.1109/CVPR.2008.4587597,—
-ORB,手工特征与浅层检测,ORB: An efficient alternative to SIFT or SURF,局部特征；关键点；目标检测,https://doi.org/10.1109/ICCV.2011.6126544,—
-SSCBOW,手工特征与浅层检测,Automatic target detection in high-resolution remote sensing images using spatial sparse coding bag-of-words model,稀疏编码；词袋模型；遥感检测,https://doi.org/10.1109/LGRS.2011.2161569,—
-COPD,手工特征与浅层检测,,手工特征；遥感目标检测,—,—
-Multi-Cue,手工特征与浅层检测,,多线索；航空图像检测,—,—
-3D-Teacher,手工特征与浅层检测,A 3D teacher for car detection in aerial images,三维几何；车辆检测；航空图像,https://doi.org/10.1109/ICCV.2007.4408834,—
-SIFT-SVM,手工特征与浅层检测,A SIFT-SVM method for detecting cars in UAV images,SIFT；SVM；车辆检测；无人机,https://doi.org/10.1109/IGARSS.2012.6352585,—
-Top-down HOG,手工特征与浅层检测,,HOG；俯视视角；目标检测,—,—
-GPR,手工特征与浅层检测,,高斯过程回归；目标检测,—,—
-Fast R-CNN,双阶段检测,Fast R-CNN,双阶段；区域检测；目标检测,https://doi.org/10.1109/ICCV.2015.169,—
-SPP-Net,双阶段检测,Spatial pyramid pooling in deep convolutional networks for visual recognition,空间金字塔池化；双阶段检测,https://doi.org/10.1109/TPAMI.2015.2389824,—
-Mask R-CNN,双阶段检测,Mask R-CNN,实例分割；双阶段检测,https://doi.org/10.1109/ICCV.2017.322,https://github.com/facebookresearch/detectron2
-Cascade R-CNN,双阶段检测,Cascade R-CNN: Delving into high quality object detection,级联检测；双阶段,https://doi.org/10.1109/CVPR.2018.00644,https://github.com/open-mmlab/mmdetection
-Libra R-CNN,双阶段检测,Libra R-CNN: Towards balanced learning for object detection,平衡学习；双阶段,https://doi.org/10.1109/CVPR.2019.00091,https://github.com/open-mmlab/mmdetection
-Relation Net++,双阶段检测,,关系建模；目标检测,—,—
-AugFPN,双阶段检测,,特征金字塔；双阶段检测,—,—
-HODet,双阶段检测,HODet: A new detector for arbitrary-oriented rectangular object in optical remote sensing imagery,任意方向；旋转目标；遥感,https://doi.org/10.1109/JSTARS.2024.3349596,—
-HOFA-Net,双阶段检测,HOFA-Net: A high-order feature association network for dense object detection in remote sensing,高阶特征关联；密集目标；遥感,https://doi.org/10.1109/JSTARS.2023.3335288,—
-OverFeat,单阶段检测,"OverFeat: Integrated recognition, localization and detection using convolutional networks",卷积网络；单阶段检测,https://arxiv.org/abs/1312.6229,—
-YOLO,单阶段检测,"You only look once: Unified, real-time object detection",YOLO；实时检测；单阶段,https://doi.org/10.1109/CVPR.2016.91,https://github.com/ultralytics/ultralytics
-Scaled-YOLOv4,单阶段检测,Scaled-YOLOv4: Scaling cross stage partial network,YOLO；网络缩放；实时检测,https://doi.org/10.1109/CVPR46437.2021.01283,https://github.com/WongKinYiu/ScaledYOLOv4
-SSD,单阶段检测,SSD: Single shot MultiBox detector,单阶段；多尺度；锚框,https://doi.org/10.1007/978-3-319-46448-0_2,https://github.com/weiliu89/caffe/tree/ss
-RetinaNet,单阶段检测,Focal Loss for Dense Object Detection,单阶段；Focal Loss；密集检测,https://arxiv.org/abs/1708.02002,https://github.com/facebookresearch/detectron2
-CornerNet,单阶段检测,CornerNet: Detecting objects as paired keypoints,关键点；单阶段检测,https://doi.org/10.1007/978-3-030-01264-9_45,https://github.com/princeton-vl/CornerNet
-EfficientDet,单阶段检测,EfficientDet: Scalable and efficient object detection,高效检测；BiFPN,https://doi.org/10.1109/CVPR42600.2020.01079,https://github.com/google/automl/tree/master/efficientdet
-MFCANet,单阶段检测,MFCANet: Multiscale feature context aggregation network for oriented object detection in remote-sensing images,多尺度；上下文聚合；旋转目标,https://doi.org/10.1109/ACCESS.2024.3381539,—
-YOLO-SPD,单阶段检测,YOLO-SPD: Tiny objects localization on remote sensing based on You Only Look Once and Space-to-Depth convolution,微小目标；Space-to-Depth；YOLO,https://doi.org/10.1109/ICCE59016.2024.10444386,—
-STODNet,单阶段检测,STODNet: Sparse convolution for super tiny object detection from remote sensing image,超小目标；稀疏卷积,https://doi.org/10.1109/IGARSS53475.2024.10641910,—
-CSD-E,单阶段检测,,单阶段；无人机检测,—,—
-DETR,Transformer检测,End-to-end object detection with transformers,Transformer；端到端检测,https://doi.org/10.1007/978-3-030-58452-8_13,https://github.com/facebookresearch/detr
-Deformable DETR,Transformer检测,Deformable DETR: Deformable Transformers for End-to-End Object Detection,Transformer；可变形注意力；小目标,https://arxiv.org/abs/2010.04159,https://github.com/fundamentalvision/Deformable-DETR
-Swin Transformer,Transformer检测,Swin Transformer: Hierarchical Vision Transformer using Shifted Windows,Transformer；层次化特征；窗口注意力,https://arxiv.org/abs/2103.14030,https://github.com/microsoft/Swin-Transformer
-ADT-Det,Transformer检测,ADT-Det: Adaptive dynamic refined single-stage transformer detector for arbitrary-oriented object detection in satellite optical imagery,Transformer；旋转目标；遥感,https://doi.org/10.3390/rs13132623,—
-EMO2-DETR,Transformer检测,EMO2-DETR: Efficient-matching oriented object detection with transformers,Transformer；高效匹配；旋转目标,https://doi.org/10.1109/TGRS.2023.3300154,—
-OrientedFormer,Transformer检测,OrientedFormer: An end-to-end transformer-based oriented object detector in remote sensing images,Transformer；旋转目标；遥感,https://doi.org/10.1109/TGRS.2024.3456240,—
-Faster Transformer-DS,Transformer检测,Faster Transformer-DS: Multiscale vehicle detection of remote sensing images based on Transformer and distance-scale loss,Transformer；多尺度；车辆检测,https://doi.org/10.1109/JSTARS.2023.3335283,—
-UAV-DETR,Transformer检测,UAV-DETR: An enhanced RT-DETR architecture for efficient small object detection in UAV imagery,无人机；Transformer；小目标,https://doi.org/10.3390/s25154582,https://github.com/ValiantDiligent/UAV-DETR
-ZoomInNet,轻量化检测,ZoomInNet: A novel small object detection network for remote sensing images,轻量化；小目标；跨尺度蒸馏,https://www.mdpi.com/2072-4292/13/6/1198,https://github.com/HATFormer/ZoomInNet-cross-scale-distillation
-KDRNet,轻量化检测,,知识蒸馏；轻量化；无人机检测,—,—
-MJPNet-S,轻量化检测,MJPNet-S*: Multistyle joint-perception network with knowledge distillation for drone RGB-thermal crowd density estimation in smart cities,知识蒸馏；RGB-热红外；人群密度,https://doi.org/10.1109/JIOT.2024.3369642,—
-FBRT-YOLO,轻量化检测,FBRT-YOLO: Faster and better for real-time aerial image detection,实时检测；航空影像；轻量化,https://doi.org/10.1609/aaai.v39i8.32937,https://github.com/CRONAlDO7531/FCM-FBRT-YOLO
-LWUAVDet,轻量化检测,LWUAVDet: A lightweight UAV object detection network on edge devices,边缘部署；轻量化；无人机,https://doi.org/10.1109/JIOT.2024.3388045,—
-MSOA-Net,遮挡与密集场景,Multi-scale and occlusion aware network for vehicle detection and segmentation on UAV aerial images,遮挡；多尺度；检测与分割,https://doi.org/10.3390/rs12111760,—
-D-A-Feature Fusion SSD,遮挡与密集场景,,遮挡；特征融合；SSD,—,—
-GANet,遮挡与密集场景,,遮挡；关系建模；无人机检测,—,—
-DMNet,大视场与分布不均,Density map guided object detection in aerial images,密度图；大视场；小目标,https://doi.org/10.1109/CVPRW50498.2020.00103,—
-BSSD,大视场与分布不均,,大视场；密集目标；单阶段,—,—
-PRDet,大视场与分布不均,Pareto refocusing for drone-view object detection,无人机视角；长尾分布；检测,https://doi.org/10.1109/TCSVT.2022.3210207,—
-DSHNet,大视场与分布不均,,密集目标；多尺度,—,—
-ClusDet,大视场与分布不均,Clustered object detection in aerial images,聚类；大视场；遥感检测,https://doi.org/10.1109/ICCV.2019.00840,—
-CRENet,大视场与分布不均,,密集目标；上下文,—,—
-GLSAN,大视场与分布不均,A global-local self-adaptive network for drone-view object detection,全局局部；自适应；无人机检测,https://doi.org/10.1109/TIP.2020.3045636,—
-UCGNet,大视场与分布不均,Unsupervised cluster guided object detection in aerial images,无监督聚类；遥感检测,https://doi.org/10.1109/JSTARS.2021.3122152,—
-LightGAN / LighterGAN,图像质量增强,LighterGAN: An illumination enhancement method for urban UAV imagery,低照度增强；GAN；无人机,https://doi.org/10.3390/rs13071371,—
-Drone-GAN,图像质量增强,,图像增强；GAN；无人机,—,—
-FFA-Net,图像质量增强,FFA-Net: Feature fusion attention network for single image dehazing,去雾；注意力；图像增强,https://doi.org/10.1609/aaai.v34i07.6865,—
-PAA,图像质量增强,Probabilistic anchor assignment with IoU prediction for object detection,概率锚框分配；IoU预测,https://doi.org/10.1007/978-3-030-58595-2_22,—
-AARN,任意方向目标,Affinity-aware relation network for oriented object detection in aerial images,旋转目标；关系建模；遥感,https://doi.org/10.1007/978-3-031-26348-4_22,—
-Oriented R-CNN,任意方向目标,Oriented R-CNN for object detection,旋转目标；双阶段,https://doi.org/10.1109/ICCV48922.2021.00350,—
-S2A-Net,任意方向目标,,旋转目标；特征对齐,—,—
-R3Det,任意方向目标,Refined single-stage detector with feature refinement for rotating object,旋转目标；单阶段；特征细化,https://doi.org/10.1609/aaai.v35i4.16426,—
-DCFL,任意方向目标,Dynamic coarse-to-fine learning for oriented tiny object detection,旋转小目标；粗到细学习,https://doi.org/10.1109/CVPR52729.2023.00707,—
-DAL,任意方向目标,Dynamic anchor learning for arbitrary-oriented object detection,动态锚框；旋转目标,https://doi.org/10.1609/aaai.v35i3.16336,—
-SASM,任意方向目标,Shape-adaptive selection and measurement for oriented object detection,形状自适应；旋转目标,https://doi.org/10.1609/aaai.v36i1.19975,—
-CSL,任意方向目标,Arbitrary-oriented object detection with circular smooth label,旋转目标；角度编码,https://doi.org/10.1007/978-3-030-58598-3_40,—
-GWD,任意方向目标,Rethinking rotated object detection with Gaussian Wasserstein distance loss,旋转目标；高斯 Wasserstein 距离,https://proceedings.mlr.press/v139/yang21l.html,—
-KLD,任意方向目标,Learning high-precision bounding box for rotated object detection via Kullback-Leibler divergence,旋转目标；KL散度,https://proceedings.neurips.cc/paper/2021/hash/7dd0240cd412f5f4c3c9b0f3f3b3e9f6-Abstract.html,—
-KRRD,任意方向目标,,旋转目标；回归损失,—,—
-UA-CMDet,多模态检测,Drone-based RGB-infrared cross-modality vehicle detection via uncertainty-aware learning,RGB-红外；不确定性；车辆检测,https://doi.org/10.1109/TCSVT.2022.3168279,—
-YOLO-SA,多模态检测,,RGB-红外；YOLO；多模态,—,—
-RTM-UAVDet,多模态检测,RTM-UAVDet: A real-time multimodal UAV detector,多模态；实时检测；无人机,https://doi.org/10.1109/TAES.2024.3446460,—
-LPM,多模态检测,Local point matching for collaborative image registration and RGBT anti-UAV tracking,RGBT；配准；反无人机跟踪,https://doi.org/10.1007/978-981-97-8858-3_29,—
-Deeplomatics,多模态检测,Deeplomatics: A deep-learning based multimodal approach for aerial drone detection and localization,多模态；声学；无人机定位,—,—
-AV-FDTI,多模态检测,AV-FDTI: Audio-visual fusion for drone threat identification,音视频融合；威胁识别,https://doi.org/10.1016/j.jai.2024.06.002,—
-PHSI-RTDETR,多模态检测,PHSI-RTDETR: A lightweight infrared small target detection algorithm based on UAV aerial photography,红外；小目标；轻量化,https://doi.org/10.3390/drones8060240,—
-SegNet,目标分割,SegNet: A deep convolutional encoder-decoder architecture for image segmentation,语义分割；编码器—解码器；无人机,https://doi.org/10.1109/TPAMI.2016.2644615,—
-U-Net,目标分割,U-Net: Convolutional networks for biomedical image segmentation,语义分割；跳跃连接；编码器—解码器,https://doi.org/10.1007/978-3-319-24574-4_28,https://github.com/milesial/Pytorch-UNet
-PointNet++,三维目标检测,PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space,点云；三维检测；点集,https://arxiv.org/abs/1706.02413,https://github.com/charlesq34/pointnet2
-PointRCNN,三维目标检测,PointRCNN: 3D object proposal generation and detection from point cloud,点云；三维检测；两阶段,https://doi.org/10.1109/CVPR.2019.00086,https://github.com/sshaoshuai/PointRCNN
-VoxelNet,三维目标检测,VoxelNet: End-to-end learning for point cloud based 3D object detection,点云；体素；三维检测,https://doi.org/10.1109/CVPR.2018.00472,https://github.com/ankitdhall/3dvnet
-SECOND,三维目标检测,SECOND: Sparsely embedded convolutional detection,稀疏卷积；体素；三维检测,https://doi.org/10.3390/s18103337,https://github.com/traveller59/second.pytorch
-SA-SSD,三维目标检测,Structure aware single-stage 3D object detection from point cloud,点云；结构感知；三维检测,https://doi.org/10.1109/CVPR42600.2020.01189,https://github.com/skyhehe123/SA-SSD
-PV-RCNN,三维目标检测,PV-RCNN: Point-voxel feature set abstraction for 3D object detection,点云；点体素融合；三维检测,https://doi.org/10.1109/CVPR42600.2020.01054,https://github.com/open-mmlab/OpenPCDet
+"方法/模型","研究方向","论文题名","关键词","论文入口","代码或项目入口"
+"VJ Det","手工特征与浅层检测","Rapid object detection using a boosted cascade of simple features","手工特征；级联分类器；目标检测","https://doi.org/10.1109/CVPR.2001.990517","—"
+"HOG Det / HOG+SVM hybrid detector / HOG+SVM palm-tree detector","手工特征与浅层检测","Histograms of oriented gradients for human detection","手工特征；HOG；SVM；目标检测","https://doi.org/10.1109/CVPR.2005.177","—"
+"DPM","手工特征与浅层检测","A discriminatively trained, multiscale, deformable part model","手工特征；可变形部件模型；目标检测","https://doi.org/10.1109/CVPR.2008.4587597","—"
+"ORB","手工特征与浅层检测","ORB: An efficient alternative to SIFT or SURF","局部特征；关键点；目标检测","https://doi.org/10.1109/ICCV.2011.6126544","—"
+"SSCBOW","手工特征与浅层检测","Automatic target detection in high-resolution remote sensing images using spatial sparse coding bag-of-words model","稀疏编码；词袋模型；遥感检测","https://doi.org/10.1109/LGRS.2011.2161569","—"
+"COPD","手工特征与浅层检测","Multiclass geospatial object detection and geographic image classification based on collection of part detectors","手工特征；遥感目标检测","https://doi.org/10.1016/j.isprsjprs.2014.10.002","—"
+"Multi-Cue","手工特征与浅层检测","Multi-Cue Vehicle Detection for Semantic Video Compression in Georegistered Aerial Videos","多线索；航空图像检测","https://arxiv.org/abs/1907.01176","—"
+"3D-Teacher","手工特征与浅层检测","A 3D teacher for car detection in aerial images","三维几何；车辆检测；航空图像","https://doi.org/10.1109/ICCV.2007.4408834","—"
+"SIFT-SVM","手工特征与浅层检测","A SIFT-SVM method for detecting cars in UAV images","SIFT；SVM；车辆检测；无人机","https://doi.org/10.1109/IGARSS.2012.6352585","—"
+"Top-down HOG","手工特征与浅层检测","","HOG；俯视视角；目标检测","—","—"
+"GPR","手工特征与浅层检测","","高斯过程回归；目标检测","—","—"
+"Fast R-CNN","双阶段检测","Fast R-CNN","双阶段；区域检测；目标检测","https://doi.org/10.1109/ICCV.2015.169","—"
+"SPP-Net","双阶段检测","Spatial pyramid pooling in deep convolutional networks for visual recognition","空间金字塔池化；双阶段检测","https://doi.org/10.1109/TPAMI.2015.2389824","—"
+"Mask R-CNN","双阶段检测","Mask R-CNN","实例分割；双阶段检测","https://doi.org/10.1109/ICCV.2017.322","https://github.com/facebookresearch/detectron2"
+"Cascade R-CNN","双阶段检测","Cascade R-CNN: Delving into high quality object detection","级联检测；双阶段","https://doi.org/10.1109/CVPR.2018.00644","https://github.com/open-mmlab/mmdetection"
+"Libra R-CNN","双阶段检测","Libra R-CNN: Towards balanced learning for object detection","平衡学习；双阶段","https://doi.org/10.1109/CVPR.2019.00091","https://github.com/open-mmlab/mmdetection"
+"Relation Net++","双阶段检测","","关系建模；目标检测","—","—"
+"AugFPN","双阶段检测","AugFPN: Improving Multi-Scale Feature Learning for Object Detection","特征金字塔；双阶段检测","https://doi.org/10.1109/CVPR42600.2020.01261","https://github.com/Gus-Guo/AugFPN"
+"HODet","双阶段检测","HODet: A new detector for arbitrary-oriented rectangular object in optical remote sensing imagery","任意方向；旋转目标；遥感","https://doi.org/10.1109/JSTARS.2024.3349596","—"
+"HOFA-Net","双阶段检测","HOFA-Net: A high-order feature association network for dense object detection in remote sensing","高阶特征关联；密集目标；遥感","https://doi.org/10.1109/JSTARS.2023.3335288","—"
+"OverFeat","单阶段检测","OverFeat: Integrated recognition, localization and detection using convolutional networks","卷积网络；单阶段检测","https://arxiv.org/abs/1312.6229","—"
+"YOLO","单阶段检测","You only look once: Unified, real-time object detection","YOLO；实时检测；单阶段","https://doi.org/10.1109/CVPR.2016.91","https://github.com/ultralytics/ultralytics"
+"Scaled-YOLOv4","单阶段检测","Scaled-YOLOv4: Scaling cross stage partial network","YOLO；网络缩放；实时检测","https://doi.org/10.1109/CVPR46437.2021.01283","https://github.com/WongKinYiu/ScaledYOLOv4"
+"SSD","单阶段检测","SSD: Single shot MultiBox detector","单阶段；多尺度；锚框","https://doi.org/10.1007/978-3-319-46448-0_2","https://github.com/weiliu89/caffe/tree/ss"
+"RetinaNet","单阶段检测","Focal Loss for Dense Object Detection","单阶段；Focal Loss；密集检测","https://arxiv.org/abs/1708.02002","https://github.com/facebookresearch/detectron2"
+"CornerNet","单阶段检测","CornerNet: Detecting objects as paired keypoints","关键点；单阶段检测","https://doi.org/10.1007/978-3-030-01264-9_45","https://github.com/princeton-vl/CornerNet"
+"EfficientDet","单阶段检测","EfficientDet: Scalable and efficient object detection","高效检测；BiFPN","https://doi.org/10.1109/CVPR42600.2020.01079","https://github.com/google/automl/tree/master/efficientdet"
+"MFCANet","单阶段检测","MFCANet: Multiscale feature context aggregation network for oriented object detection in remote-sensing images","多尺度；上下文聚合；旋转目标","https://doi.org/10.1109/ACCESS.2024.3381539","—"
+"YOLO-SPD","单阶段检测","YOLO-SPD: Tiny objects localization on remote sensing based on You Only Look Once and Space-to-Depth convolution","微小目标；Space-to-Depth；YOLO","https://doi.org/10.1109/ICCE59016.2024.10444386","—"
+"STODNet","单阶段检测","STODNet: Sparse convolution for super tiny object detection from remote sensing image","超小目标；稀疏卷积","https://doi.org/10.1109/IGARSS53475.2024.10641910","—"
+"CSD-E","单阶段检测","","单阶段；无人机检测","—","—"
+"DETR","Transformer检测","End-to-end object detection with transformers","Transformer；端到端检测","https://doi.org/10.1007/978-3-030-58452-8_13","https://github.com/facebookresearch/detr"
+"Deformable DETR","Transformer检测","Deformable DETR: Deformable Transformers for End-to-End Object Detection","Transformer；可变形注意力；小目标","https://arxiv.org/abs/2010.04159","https://github.com/fundamentalvision/Deformable-DETR"
+"Swin Transformer","Transformer检测","Swin Transformer: Hierarchical Vision Transformer using Shifted Windows","Transformer；层次化特征；窗口注意力","https://arxiv.org/abs/2103.14030","https://github.com/microsoft/Swin-Transformer"
+"ADT-Det","Transformer检测","ADT-Det: Adaptive dynamic refined single-stage transformer detector for arbitrary-oriented object detection in satellite optical imagery","Transformer；旋转目标；遥感","https://doi.org/10.3390/rs13132623","—"
+"EMO2-DETR","Transformer检测","EMO2-DETR: Efficient-matching oriented object detection with transformers","Transformer；高效匹配；旋转目标","https://doi.org/10.1109/TGRS.2023.3300154","—"
+"OrientedFormer","Transformer检测","OrientedFormer: An end-to-end transformer-based oriented object detector in remote sensing images","Transformer；旋转目标；遥感","https://doi.org/10.1109/TGRS.2024.3456240","—"
+"Faster Transformer-DS","Transformer检测","Faster Transformer-DS: Multiscale vehicle detection of remote sensing images based on Transformer and distance-scale loss","Transformer；多尺度；车辆检测","https://doi.org/10.1109/JSTARS.2023.3335283","—"
+"UAV-DETR","Transformer检测","UAV-DETR: An enhanced RT-DETR architecture for efficient small object detection in UAV imagery","无人机；Transformer；小目标","https://doi.org/10.3390/s25154582","https://github.com/ValiantDiligent/UAV-DETR"
+"ZoomInNet","轻量化检测","ZoomInNet: A novel small object detection network for remote sensing images","轻量化；小目标；跨尺度蒸馏","https://www.mdpi.com/2072-4292/13/6/1198","https://github.com/HATFormer/ZoomInNet-cross-scale-distillation"
+"KDRNet","轻量化检测","","知识蒸馏；轻量化；无人机检测","—","—"
+"MJPNet-S","轻量化检测","MJPNet-S*: Multistyle joint-perception network with knowledge distillation for drone RGB-thermal crowd density estimation in smart cities","知识蒸馏；RGB-热红外；人群密度","https://doi.org/10.1109/JIOT.2024.3369642","—"
+"FBRT-YOLO","轻量化检测","FBRT-YOLO: Faster and better for real-time aerial image detection","实时检测；航空影像；轻量化","https://doi.org/10.1609/aaai.v39i8.32937","https://github.com/CRONAlDO7531/FCM-FBRT-YOLO"
+"LWUAVDet","轻量化检测","LWUAVDet: A lightweight UAV object detection network on edge devices","边缘部署；轻量化；无人机","https://doi.org/10.1109/JIOT.2024.3388045","—"
+"MSOA-Net","遮挡与密集场景","Multi-scale and occlusion aware network for vehicle detection and segmentation on UAV aerial images","遮挡；多尺度；检测与分割","https://doi.org/10.3390/rs12111760","—"
+"D-A-Feature Fusion SSD","遮挡与密集场景","Multi-scale feature fusion UAV image object detection method based on dilated convolution and attention mechanism","遮挡；特征融合；SSD","https://doi.org/10.1145/3446999.3447023","—"
+"GANet","遮挡与密集场景","Guided Attention Network for Object Detection and Counting on Drones","遮挡；关系建模；无人机检测","https://doi.org/10.1145/3394171.3413816","https://isrc.iscas.ac.cn/gitlab/research/ganet"
+"DMNet","大视场与分布不均","Density map guided object detection in aerial images","密度图；大视场；小目标","https://doi.org/10.1109/CVPRW50498.2020.00103","—"
+"BSSD","大视场与分布不均","Robust vehicle detection in high-resolution aerial images with imbalanced data","大视场；密集目标；单阶段","https://doi.org/10.1109/TAI.2021.3081057","—"
+"PRDet","大视场与分布不均","Pareto refocusing for drone-view object detection","无人机视角；长尾分布；检测","https://doi.org/10.1109/TCSVT.2022.3210207","—"
+"DSHNet","大视场与分布不均","","密集目标；多尺度","—","https://github.com/we1pingyu/DSHNet"
+"ClusDet","大视场与分布不均","Clustered object detection in aerial images","聚类；大视场；遥感检测","https://doi.org/10.1109/ICCV.2019.00840","—"
+"CRENet","大视场与分布不均","Object Detection Using Clustering Algorithm Adaptive Searching Regions in Aerial Images","密集目标；上下文","https://doi.org/10.1007/978-3-030-66823-5_39","—"
+"GLSAN","大视场与分布不均","A global-local self-adaptive network for drone-view object detection","全局局部；自适应；无人机检测","https://doi.org/10.1109/TIP.2020.3045636","—"
+"UCGNet","大视场与分布不均","Unsupervised cluster guided object detection in aerial images","无监督聚类；遥感检测","https://doi.org/10.1109/JSTARS.2021.3122152","—"
+"LightGAN / LighterGAN","图像质量增强","LighterGAN: An illumination enhancement method for urban UAV imagery","低照度增强；GAN；无人机","https://doi.org/10.3390/rs13071371","—"
+"Drone-GAN","图像质量增强","An Adaptive Deblurring Vehicle Detection Method for High-Speed Moving Drones: Resistance to Shake","图像增强；GAN；无人机","https://doi.org/10.3390/e23101358","—"
+"FFA-Net","图像质量增强","FFA-Net: Feature fusion attention network for single image dehazing","去雾；注意力；图像增强","https://doi.org/10.1609/aaai.v34i07.6865","—"
+"PAA","图像质量增强","Probabilistic anchor assignment with IoU prediction for object detection","概率锚框分配；IoU预测","https://doi.org/10.1007/978-3-030-58595-2_22","—"
+"AARN","任意方向目标","Affinity-aware relation network for oriented object detection in aerial images","旋转目标；关系建模；遥感","https://doi.org/10.1007/978-3-031-26348-4_22","—"
+"Oriented R-CNN","任意方向目标","Oriented R-CNN for object detection","旋转目标；双阶段","https://doi.org/10.1109/ICCV48922.2021.00350","—"
+"S2A-Net","任意方向目标","","旋转目标；特征对齐","—","https://github.com/csuhan/s2anet"
+"R3Det","任意方向目标","Refined single-stage detector with feature refinement for rotating object","旋转目标；单阶段；特征细化","https://doi.org/10.1609/aaai.v35i4.16426","—"
+"DCFL","任意方向目标","Dynamic coarse-to-fine learning for oriented tiny object detection","旋转小目标；粗到细学习","https://doi.org/10.1109/CVPR52729.2023.00707","—"
+"DAL","任意方向目标","Dynamic anchor learning for arbitrary-oriented object detection","动态锚框；旋转目标","https://doi.org/10.1609/aaai.v35i3.16336","—"
+"SASM","任意方向目标","Shape-adaptive selection and measurement for oriented object detection","形状自适应；旋转目标","https://doi.org/10.1609/aaai.v36i1.19975","—"
+"CSL","任意方向目标","Arbitrary-oriented object detection with circular smooth label","旋转目标；角度编码","https://doi.org/10.1007/978-3-030-58598-3_40","—"
+"GWD","任意方向目标","Rethinking rotated object detection with Gaussian Wasserstein distance loss","旋转目标；高斯 Wasserstein 距离","https://proceedings.mlr.press/v139/yang21l.html","—"
+"KLD","任意方向目标","Learning high-precision bounding box for rotated object detection via Kullback-Leibler divergence","旋转目标；KL散度","https://proceedings.neurips.cc/paper/2021/hash/7dd0240cd412f5f4c3c9b0f3f3b3e9f6-Abstract.html","—"
+"KRRD","任意方向目标","","旋转目标；回归损失","—","—"
+"UA-CMDet","多模态检测","Drone-based RGB-infrared cross-modality vehicle detection via uncertainty-aware learning","RGB-红外；不确定性；车辆检测","https://doi.org/10.1109/TCSVT.2022.3168279","—"
+"YOLO-SA","多模态检测","","RGB-红外；YOLO；多模态","—","—"
+"RTM-UAVDet","多模态检测","RTM-UAVDet: A real-time multimodal UAV detector","多模态；实时检测；无人机","https://doi.org/10.1109/TAES.2024.3446460","—"
+"LPM","多模态检测","Local point matching for collaborative image registration and RGBT anti-UAV tracking","RGBT；配准；反无人机跟踪","https://doi.org/10.1007/978-981-97-8858-3_29","—"
+"Deeplomatics","多模态检测","Deeplomatics: A deep-learning based multimodal approach for aerial drone detection and localization","多模态；声学；无人机定位","https://acoustique.cnam.fr/contacts/bavu/en/publication/hengy-hal-03831918/","—"
+"AV-FDTI","多模态检测","AV-FDTI: Audio-visual fusion for drone threat identification","音视频融合；威胁识别","https://doi.org/10.1016/j.jai.2024.06.002","—"
+"PHSI-RTDETR","多模态检测","PHSI-RTDETR: A lightweight infrared small target detection algorithm based on UAV aerial photography","红外；小目标；轻量化","https://doi.org/10.3390/drones8060240","—"
+"SegNet","目标分割","SegNet: A deep convolutional encoder-decoder architecture for image segmentation","语义分割；编码器—解码器；无人机","https://doi.org/10.1109/TPAMI.2016.2644615","—"
+"U-Net","目标分割","U-Net: Convolutional networks for biomedical image segmentation","语义分割；跳跃连接；编码器—解码器","https://doi.org/10.1007/978-3-319-24574-4_28","https://github.com/milesial/Pytorch-UNet"
+"PointNet++","三维目标检测","PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space","点云；三维检测；点集","https://arxiv.org/abs/1706.02413","https://github.com/charlesq34/pointnet2"
+"PointRCNN","三维目标检测","PointRCNN: 3D object proposal generation and detection from point cloud","点云；三维检测；两阶段","https://doi.org/10.1109/CVPR.2019.00086","https://github.com/sshaoshuai/PointRCNN"
+"VoxelNet","三维目标检测","VoxelNet: End-to-end learning for point cloud based 3D object detection","点云；体素；三维检测","https://doi.org/10.1109/CVPR.2018.00472","https://github.com/ankitdhall/3dvnet"
+"SECOND","三维目标检测","SECOND: Sparsely embedded convolutional detection","稀疏卷积；体素；三维检测","https://doi.org/10.3390/s18103337","https://github.com/traveller59/second.pytorch"
+"SA-SSD","三维目标检测","Structure aware single-stage 3D object detection from point cloud","点云；结构感知；三维检测","https://doi.org/10.1109/CVPR42600.2020.01189","https://github.com/skyhehe123/SA-SSD"
+"PV-RCNN","三维目标检测","PV-RCNN: Point-voxel feature set abstraction for 3D object detection","点云；点体素融合；三维检测","https://doi.org/10.1109/CVPR42600.2020.01054","https://github.com/open-mmlab/OpenPCDet"
